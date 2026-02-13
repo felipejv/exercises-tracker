@@ -1,0 +1,17 @@
+{
+    "name": "exercise-tracker-server",
+    "version": "1.0.0",
+    "description": "API for Exercise Tracker",
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "start": "node index.js",
+        "seed": "node seed.js"
+    },
+    "dependencies": {
+        "sqlite3": "^5.1.7",
+        "body-parser": "^1.20.3",
+        "cors": "^2.8.5",
+        "express": "^4.21.2"
+    }
+}

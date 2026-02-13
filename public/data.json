@@ -1,0 +1,556 @@
+[
+  {
+    "date": "2026-02-10",
+    "exercises": [
+      {
+        "name": "Caminar",
+        "category": "Cardio"
+      },
+      {
+        "name": "Subir Y Bajar Escaleras",
+        "category": "Piernas"
+      }
+    ]
+  },
+  {
+    "date": "2026-02-09",
+    "exercises": [
+      {
+        "name": "Caminar",
+        "category": "Cardio"
+      }
+    ]
+  },
+  {
+    "date": "2026-02-08",
+    "exercises": [
+      {
+        "name": "Estrujar Toalla",
+        "category": "Manos/Agarre"
+      },
+      {
+        "name": "Levantar Una Botella",
+        "category": "Brazos"
+      },
+      {
+        "name": "Levantarse De La Silla",
+        "category": "Piernas"
+      },
+      {
+        "name": "Estiramiento De Brazos",
+        "category": "Flexibilidad"
+      },
+      {
+        "name": "Flexión de pierna sin silla",
+        "category": "Piernas"
+      }
+    ]
+  },
+  {
+    "date": "2026-02-07",
+    "exercises": [
+      {
+        "name": "Levantarse De La Silla",
+        "category": "Piernas"
+      },
+      {
+        "name": "Flexión de pierna sin silla",
+        "category": "Piernas"
+      }
+    ]
+  },
+  {
+    "date": "2026-02-06",
+    "exercises": [
+      {
+        "name": "Caminar",
+        "category": "Cardio"
+      },
+      {
+        "name": "Levantarse De La Silla",
+        "category": "Piernas"
+      }
+    ]
+  },
+  {
+    "date": "2026-02-05",
+    "exercises": [
+      {
+        "name": "Caminar",
+        "category": "Cardio"
+      },
+      {
+        "name": "Estrujar Toalla",
+        "category": "Manos/Agarre"
+      },
+      {
+        "name": "Levantar Una Botella",
+        "category": "Brazos"
+      }
+    ]
+  },
+  {
+    "date": "2026-02-04",
+    "exercises": [
+      {
+        "name": "Estrujar Toalla",
+        "category": "Manos/Agarre"
+      },
+      {
+        "name": "Levantar Una Botella",
+        "category": "Brazos"
+      },
+      {
+        "name": "Levantarse De La Silla",
+        "category": "Piernas"
+      },
+      {
+        "name": "Estiramiento De Brazos",
+        "category": "Flexibilidad"
+      },
+      {
+        "name": "Sentado estirar elástica desde el pie",
+        "category": "Flexibilidad"
+      },
+      {
+        "name": "Estirar elástica con Horizontal con brazos",
+        "category": "Brazos"
+      },
+      {
+        "name": "Esti de elástica Diagonal",
+        "category": "Brazos/Hombros"
+      }
+    ]
+  },
+  {
+    "date": "2026-02-03",
+    "exercises": [
+      {
+        "name": "Estrujar Toalla",
+        "category": "Manos/Agarre"
+      },
+      {
+        "name": "Levantar Una Botella",
+        "category": "Brazos"
+      },
+      {
+        "name": "Levantarse De La Silla",
+        "category": "Piernas"
+      },
+      {
+        "name": "Estiramiento De Brazos",
+        "category": "Flexibilidad"
+      },
+      {
+        "name": "Sentado estirar elástica desde el pie",
+        "category": "Flexibilidad"
+      },
+      {
+        "name": "Estirar elástica con Horizontal con brazos",
+        "category": "Brazos"
+      },
+      {
+        "name": "Esti de elástica Diagonal",
+        "category": "Brazos/Hombros"
+      }
+    ]
+  },
+  {
+    "date": "2026-02-02",
+    "exercises": []
+  },
+  {
+    "date": "2026-02-01",
+    "exercises": [
+      {
+        "name": "Estrujar Toalla",
+        "category": "Manos/Agarre"
+      },
+      {
+        "name": "Levantar Una Botella",
+        "category": "Brazos"
+      },
+      {
+        "name": "Levantarse De La Silla",
+        "category": "Piernas"
+      },
+      {
+        "name": "Estiramiento De Brazos",
+        "category": "Flexibilidad"
+      }
+    ]
+  },
+  {
+    "date": "2026-01-31",
+    "exercises": []
+  },
+  {
+    "date": "2026-01-30",
+    "exercises": [
+      {
+        "name": "Estrujar Toalla",
+        "category": "Manos/Agarre"
+      },
+      {
+        "name": "Levantar Una Botella",
+        "category": "Brazos"
+      },
+      {
+        "name": "Levantarse De La Silla",
+        "category": "Piernas"
+      },
+      {
+        "name": "Estiramiento De Brazos",
+        "category": "Flexibilidad"
+      },
+      {
+        "name": "Sentado estirar elástica desde el pie",
+        "category": "Flexibilidad"
+      },
+      {
+        "name": "Esti de elástica Diagonal",
+        "category": "Brazos/Hombros"
+      }
+    ]
+  },
+  {
+    "date": "2026-01-29",
+    "exercises": [
+      {
+        "name": "Estrujar Toalla",
+        "category": "Manos/Agarre"
+      },
+      {
+        "name": "Levantar Una Botella",
+        "category": "Brazos"
+      },
+      {
+        "name": "Levantarse De La Silla",
+        "category": "Piernas"
+      }
+    ]
+  },
+  {
+    "date": "2026-01-28",
+    "exercises": [
+      {
+        "name": "Estrujar Toalla",
+        "category": "Manos/Agarre"
+      },
+      {
+        "name": "Levantar Una Botella",
+        "category": "Brazos"
+      },
+      {
+        "name": "Levantarse De La Silla",
+        "category": "Piernas"
+      },
+      {
+        "name": "Sentado estirar elástica desde el pie",
+        "category": "Flexibilidad"
+      },
+      {
+        "name": "Estirar elástica con Horizontal con brazos",
+        "category": "Brazos"
+      },
+      {
+        "name": "Esti de elástica Diagonal",
+        "category": "Brazos/Hombros"
+      }
+    ]
+  },
+  {
+    "date": "2026-01-27",
+    "exercises": [
+      {
+        "name": "Estrujar Toalla",
+        "category": "Manos/Agarre"
+      },
+      {
+        "name": "Levantar Una Botella",
+        "category": "Brazos"
+      },
+      {
+        "name": "Levantarse De La Silla",
+        "category": "Piernas"
+      },
+      {
+        "name": "Estiramiento De Brazos",
+        "category": "Flexibilidad"
+      },
+      {
+        "name": "Estiramiento De Piernas",
+        "category": "Flexibilidad"
+      }
+    ]
+  },
+  {
+    "date": "2026-01-26",
+    "exercises": []
+  },
+  {
+    "date": "2026-01-25",
+    "exercises": []
+  },
+  {
+    "date": "2026-01-24",
+    "exercises": []
+  },
+  {
+    "date": "2026-01-23",
+    "exercises": [
+      {
+        "name": "Estrujar Toalla",
+        "category": "Manos/Agarre"
+      },
+      {
+        "name": "Levantar Una Botella",
+        "category": "Brazos"
+      },
+      {
+        "name": "Levantarse De La Silla",
+        "category": "Piernas"
+      },
+      {
+        "name": "Estiramiento De Brazos",
+        "category": "Flexibilidad"
+      },
+      {
+        "name": "Estiramiento De Piernas",
+        "category": "Flexibilidad"
+      },
+      {
+        "name": "Sentado estirar elástica desde el pie",
+        "category": "Flexibilidad"
+      },
+      {
+        "name": "Estirar elástica con Horizontal con brazos",
+        "category": "Brazos"
+      },
+      {
+        "name": "Esti de elástica Diagonal",
+        "category": "Brazos/Hombros"
+      },
+      {
+        "name": "Musculo de pie y pantorrilla",
+        "category": "Piernas"
+      },
+      {
+        "name": "Ext rodilla sin carga",
+        "category": "Piernas"
+      },
+      {
+        "name": "Ext rodilla con carga",
+        "category": "Piernas"
+      },
+      {
+        "name": "Separar muslos con elástica",
+        "category": "Piernas/Glúteos"
+      },
+      {
+        "name": "levantarse en puntas de pie",
+        "category": "Piernas"
+      },
+      {
+        "name": "Separación de Caderas",
+        "category": "Piernas/Caderas"
+      },
+      {
+        "name": "Separa de Cadera con Carga",
+        "category": "Piernas/Caderas"
+      },
+      {
+        "name": "Posterior del Muslo",
+        "category": "Piernas"
+      },
+      {
+        "name": "Flexión de pierna sin silla",
+        "category": "Piernas"
+      }
+    ]
+  },
+  {
+    "date": "2026-01-22",
+    "exercises": [
+      {
+        "name": "Caminar",
+        "category": "Cardio"
+      },
+      {
+        "name": "Levantar Una Botella",
+        "category": "Brazos"
+      },
+      {
+        "name": "Levantarse De La Silla",
+        "category": "Piernas"
+      },
+      {
+        "name": "Subir Y Bajar Escaleras",
+        "category": "Piernas"
+      }
+    ]
+  },
+  {
+    "date": "2026-01-21",
+    "exercises": [
+      {
+        "name": "Estrujar Toalla",
+        "category": "Manos/Agarre"
+      },
+      {
+        "name": "Levantar Una Botella",
+        "category": "Brazos"
+      },
+      {
+        "name": "Levantarse De La Silla",
+        "category": "Piernas"
+      }
+    ]
+  },
+  {
+    "date": "2026-01-20",
+    "exercises": [
+      {
+        "name": "Estrujar Toalla",
+        "category": "Manos/Agarre"
+      },
+      {
+        "name": "Levantar Una Botella",
+        "category": "Brazos"
+      },
+      {
+        "name": "Levantarse De La Silla",
+        "category": "Piernas"
+      },
+      {
+        "name": "Estiramiento De Brazos",
+        "category": "Flexibilidad"
+      }
+    ]
+  },
+  {
+    "date": "2026-01-19",
+    "exercises": [
+      {
+        "name": "Estrujar Toalla",
+        "category": "Manos/Agarre"
+      },
+      {
+        "name": "Levantar Una Botella",
+        "category": "Brazos"
+      },
+      {
+        "name": "Levantarse De La Silla",
+        "category": "Piernas"
+      },
+      {
+        "name": "Estiramiento De Brazos",
+        "category": "Flexibilidad"
+      },
+      {
+        "name": "Estiramiento De Piernas",
+        "category": "Flexibilidad"
+      },
+      {
+        "name": "Sentado estirar elástica desde el pie",
+        "category": "Flexibilidad"
+      },
+      {
+        "name": "Estirar elástica con Horizontal con brazos",
+        "category": "Brazos"
+      },
+      {
+        "name": "Esti de elástica Diagonal",
+        "category": "Brazos/Hombros"
+      }
+    ]
+  },
+  {
+    "date": "2026-01-18",
+    "exercises": [
+      {
+        "name": "Estrujar Toalla",
+        "category": "Manos/Agarre"
+      },
+      {
+        "name": "Levantar Una Botella",
+        "category": "Brazos"
+      },
+      {
+        "name": "Levantarse De La Silla",
+        "category": "Piernas"
+      },
+      {
+        "name": "Estiramiento De Brazos",
+        "category": "Flexibilidad"
+      },
+      {
+        "name": "Estiramiento De Piernas",
+        "category": "Flexibilidad"
+      }
+    ]
+  },
+  {
+    "date": "2026-01-17",
+    "exercises": []
+  },
+  {
+    "date": "2026-01-16",
+    "exercises": [
+      {
+        "name": "Estrujar Toalla",
+        "category": "Manos/Agarre"
+      },
+      {
+        "name": "Levantar Una Botella",
+        "category": "Brazos"
+      },
+      {
+        "name": "Levantarse De La Silla",
+        "category": "Piernas"
+      },
+      {
+        "name": "Estiramiento De Brazos",
+        "category": "Flexibilidad"
+      }
+    ]
+  },
+  {
+    "date": "2026-01-15",
+    "exercises": [
+      {
+        "name": "Caminar",
+        "category": "Cardio"
+      }
+    ]
+  },
+  {
+    "date": "2026-01-14",
+    "exercises": [
+      {
+        "name": "Estrujar Toalla",
+        "category": "Manos/Agarre"
+      },
+      {
+        "name": "Levantar Una Botella",
+        "category": "Brazos"
+      },
+      {
+        "name": "Levantarse De La Silla",
+        "category": "Piernas"
+      },
+      {
+        "name": "Subir Y Bajar Escaleras",
+        "category": "Piernas"
+      },
+      {
+        "name": "Estiramiento De Piernas",
+        "category": "Flexibilidad"
+      },
+      {
+        "name": "Sentado estirar elástica desde el pie",
+        "category": "Flexibilidad"
+      }
+    ]
+  }
+]
